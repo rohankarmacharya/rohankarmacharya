@@ -36,7 +36,7 @@
 
 <div align="center">
 <!-- Rename the actual file in your repo from "whoami-terminal (1).svg" to "whoami-terminal.svg" (no space/parentheses) to match this reference -->
-<img src="https://raw.githubusercontent.com/rohankarmacharya/rohankarmacharya/main/whoami-terminal.svg" width="520"/>
+<img src="https://raw.githubusercontent.com/rohankarmacharya/rohankarmacharya/main/whoami-terminal (1).svg" width="520"/>
 </div>
 
 <div align="center">
