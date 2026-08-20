@@ -167,8 +167,8 @@ Web app to read and decode Barcode and PDF417 codes.
 </div>
 
 <div align="center">
-<img height="165em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=rohankarmacharya&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=rohankarmacharya&layout=compact&theme=tokyonight&hide_border=true" />
+<!-- <img height="165em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=rohankarmacharya&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+<img height="165em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=rohankarmacharya&layout=compact&theme=tokyonight&hide_border=true" /> -->
 <br/>
 <img src="https://streak-stats.demolab.com/?user=rohankarmacharya&theme=tokyonight&hide_border=true" />
 <br/>
