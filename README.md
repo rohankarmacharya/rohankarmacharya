@@ -166,15 +166,15 @@ Web app to read and decode Barcode and PDF417 codes.
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=1800&pause=400&color=8F9DFF&center=true&vCenter=true&multiline=false&repeat=true&width=450&height=30&lines=%F0%9F%94%B4+Live+data+%E2%80%94+refreshed+on+every+visit" alt="live data indicator" />
 </div>
 
-<!-- <div align="center"> -->
-<!-- <img height="165em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=rohankarmacharya&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=rohankarmacharya&layout=compact&theme=tokyonight&hide_border=true" /> -->
-<!-- <br/> -->
-<!-- <img src="https://streak-stats.demolab.com/?user=rohankarmacharya&theme=tokyonight&hide_border=true" />
+<div align="center">
+<!-- <img height="165em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=rohankarmacharya&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" /> -->
+<!-- <img height="165em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=rohankarmacharya&layout=compact&theme=tokyonight&hide_border=true" /> -->
 <br/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rohankarmacharya&theme=tokyo-night&hide_border=true" width="100%"/>
-</div> -->
-
+<img src="https://streak-stats.demolab.com/?user=rohankarmacharya&theme=tokyonight&hide_border=true" />
+<br/>
+<!-- <img src="https://github-readme-activity-graph.vercel.app/graph?username=rohankarmacharya&theme=tokyo-night&hide_border=true" width="100%"/> -->
+</div>
+<br/>
 > **Note:** These widgets pull live from `rohankarmacharya`'s GitHub activity via third-party rendering services. They occasionally load slowly or time out on first paint — refreshing the page usually fixes it.
 
 <img src="https://raw.githubusercontent.com/rohankarmacharya/rohankarmacharya/main/divider.svg" width="100%" height="6"/>
