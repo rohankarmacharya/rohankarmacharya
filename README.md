@@ -175,7 +175,7 @@ Web app to read and decode Barcode and PDF417 codes.
 <!-- <img src="https://github-readme-activity-graph.vercel.app/graph?username=rohankarmacharya&theme=tokyo-night&hide_border=true" width="100%"/> -->
 </div>
 <br/>
-> **Note:** These widgets pull live from `rohankarmacharya`'s GitHub activity via third-party rendering services. They occasionally load slowly or time out on first paint — refreshing the page usually fixes it.
+Note: These widgets pull live from `rohankarmacharya`'s GitHub activity via third-party rendering services. They occasionally load slowly or time out on first paint — refreshing the page usually fixes it.
 
 <img src="https://raw.githubusercontent.com/rohankarmacharya/rohankarmacharya/main/divider.svg" width="100%" height="6"/>
 
