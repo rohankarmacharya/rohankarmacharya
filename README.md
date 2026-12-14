@@ -108,6 +108,15 @@
 </tr>
 </table>
 
+**Monitoring & Observability**
+
+<table>
+<tr>
+<td><img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana"/></td>
+<td><img src="https://img.shields.io/badge/Amazon_CloudWatch-FF4F8B?style=flat-square&logo=amazoncloudwatch&logoColor=white" alt="Amazon CloudWatch"/></td>
+</tr>
+</table>
+
 </div>
 
 <img src="https://raw.githubusercontent.com/rohankarmacharya/rohankarmacharya/main/divider.svg" width="100%" height="6"/>
