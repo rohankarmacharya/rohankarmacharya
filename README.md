@@ -28,7 +28,7 @@
 <tr>
 <td><img src="https://img.shields.io/badge/Role-Backend%20Developer-302b63?style=for-the-badge" alt="Role"/></td>
 <td><img src="https://img.shields.io/badge/Education-BSc.%20CSIT-8F9DFF?style=for-the-badge" alt="Education"/></td>
-<td><img src="https://img.shields.io/badge/Focus-Full%20Stack%20%26%20System%20Design-302b63?style=for-the-badge" alt="Focus"/></td>
+<td><img src="https://img.shields.io/badge/Focus-Full%20Stack%20%26%20AI/ML%20Engineering-302b63?style=for-the-badge" alt="Focus"/></td>
 </tr>
 </table>
 
